@@ -3,6 +3,12 @@ venv/
 ENV/
 env/
 
+# Node modules (for frontend/backend)
+**/node_modules/
+**/build/
+**/dist/
+**/.next/
+
 # Python cache
 __pycache__/
 *.pyc
@@ -30,12 +36,14 @@ runs/
 
 # Large datasets or temporary files
 dataset/
+mobilenet_data/
 training_data/
 uploads/
 static/uploads/
 *.dng
 *.zip
 *.tar.gz
+LABELS\ 2/
 
 # Keeping model files as they are small enough
 # mobilenet_best.pth
