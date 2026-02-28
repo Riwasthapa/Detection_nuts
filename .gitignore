@@ -1,0 +1,42 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Output and logs
+output/
+outputs/
+runs/
+*.log
+
+# Large datasets or temporary files
+dataset/
+training_data/
+uploads/
+static/uploads/
+*.dng
+*.zip
+*.tar.gz
+
+# Keeping model files as they are small enough
+# mobilenet_best.pth
+# yolov8n.pt

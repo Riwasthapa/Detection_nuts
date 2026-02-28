@@ -1,0 +1,5 @@
+{
+  "name": "NutriRipe AI",
+  "description": "A sophisticated AI-powered application that classifies the ripeness of various nuts using computer vision and Gemini Pro. Features a secure-looking dummy login and detailed ripeness analysis.",
+  "requestFramePermissions": []
+}

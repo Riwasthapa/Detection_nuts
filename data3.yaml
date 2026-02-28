@@ -1,0 +1,5 @@
+path: /Users/riwasthapa/Desktop/LABELS/data3
+train: images
+val: images
+names:
+  0: nut

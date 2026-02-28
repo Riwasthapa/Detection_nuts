@@ -1,0 +1,6 @@
+path: /Users/riwasthapa/Desktop/LABELS/training_data
+train: images
+val: images
+
+names:
+  0: nut
